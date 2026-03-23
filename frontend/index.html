@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serein | Elite Mental Well-being</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-pulse"></div>
+    
+    <nav class="nav">
+        <div class="logo">
+            <span class="icon">🌿</span>
+            <span>Serein</span>
+        </div>
+        <div class="nav-links">
+            <a href="#features">Solutions</a>
+            <a href="#science">Science</a>
+            <button class="btn-primary" style="padding: 12px 24px; font-size: 14px;" onclick="startApp()">Enter Space</button>
+        </div>
+    </nav>
+
+    <main id="landing">
+        <header class="hero fade-in">
+            <span class="badge-elite">Science-Backed Compassion</span>
+            <h1>Mental Wellness, <span class="alt">Reimagined.</span></h1>
+            <p>A private, clinical-grade AI companion built on evidence-based CBT principles to navigate life's complexities with you.</p>
+            <button class="btn-primary" onclick="startApp()">Start Your Journey</button>
+        </header>
+
+        <section id="features" class="section-title">
+            <h2>Built for Trust</h2>
+            <p>Every interaction is designed with your safety and growth as the absolute priority.</p>
+        </section>
+
+        <div class="features-grid">
+            <div class="f-card">
+                <div class="f-icon">🛡️</div>
+                <h3>Anonymous Safety</h3>
+                <p>Your identity remains protected. We use end-to-end encryption to ensure your data is for your eyes only.</p>
+            </div>
+            <div class="f-card">
+                <div class="f-icon">🧠</div>
+                <h3>CBT Framework</h3>
+                <p>Our AI is trained on Cognitive Behavioral Therapy protocols to provide solution-oriented, therapeutic support.</p>
+            </div>
+            <div class="f-card">
+                <div class="f-icon">💾</div>
+                <h3>Dynamic Context</h3>
+                <p>Serein remembers your journey, identifying patterns in your growth to offer deeper, more personalized insights over time.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Chat Overlay -->
+    <div id="app-container" class="app-container">
+        <header class="chat-header">
+            <div class="logo">
+                <span class="icon" onclick="showLanding()" style="cursor: pointer">🌿</span>
+                <h1>Serein</h1>
+            </div>
+            <div class="status" style="font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 8px;">
+                <span style="width: 8px; height: 8px; background: #10B981; border-radius: 50%;"></span>
+                Secure Session Active
+            </div>
+        </header>
+        
+        <main id="chat-box" class="chat-box">
+            <div class="message bot fade-in">
+                <div class="bubble">
+                    <p>Welcome to Serein. I am here to provide a safe space for your thoughts. How are you feeling in this moment?</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="chat-input-area">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type your thoughts here..." autocomplete="off">
+                <button id="send-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
