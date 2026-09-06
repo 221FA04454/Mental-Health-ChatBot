@@ -6,6 +6,3 @@ aiohttp
 openai
 groq
 chromadb
-sentence-transformers
-transformers
-torch
